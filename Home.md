@@ -4,3 +4,7 @@ Welcome to the turing wiki!
 ### Jack Lepird
  + Email: jlepird@mit.edu
  + Phone: 720-239-3565
+
+### Ben Nahill
+ + Email: bnahill@gmail.com
+ + Phone: 774-454-9027
