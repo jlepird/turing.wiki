@@ -11,3 +11,4 @@ Welcome to the turing wiki!
 
 ### Chad Spensky
  + Email: cspensky@mit.edu
+ + Phone: 740-632-6257
