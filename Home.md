@@ -8,3 +8,6 @@ Welcome to the turing wiki!
 ### Ben Nahill
  + Email: bnahill@gmail.com
  + Phone: 774-454-9027
+
+### Chad Spensky
+ + Email: cspensky@mit.edu
