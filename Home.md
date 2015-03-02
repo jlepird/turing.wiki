@@ -1,14 +1,6 @@
-Welcome to the turing wiki!
+Welcome to the Lincoln Lab/CCS Turing Machine wiki!
 
-## Contact Information 
-### Jack Lepird
- + Email: jlepird@mit.edu
- + Phone: 720-239-3565
+Quick List:
 
-### Ben Nahill
- + Email: bnahill@gmail.com
- + Phone: 774-454-9027
-
-### Chad Spensky
- + Email: cspensky@mit.edu
- + Phone: 740-632-6257
++ [Mentor Contact Info](https://github.com/jlepird/turing/wiki/Mentor-Contact-Info)
++ [Course History](https://github.com/jlepird/turing/wiki/Course-History)
