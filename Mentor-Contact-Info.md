@@ -10,3 +10,7 @@
 ### Chad Spensky
  + Email: cspensky@mit.edu
  + Phone: 740-632-6257
+
+### Tim Greer
+ + Email: timothydgreer@gmail.com
+ + Phone: 267-280-6385
