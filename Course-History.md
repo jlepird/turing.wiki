@@ -16,3 +16,9 @@
 ### Feb 25
   - More Arduino stuff
   - Introduction to Python classes and Tkinter
+
+### Mar 4
+  - Formal Introduction to a Turing Machine
+  - Division of labor (HW and SW components)
+  - SW: Begin programming turing machine, using touch screen
+  - HW: Begin building prototype, mounting motors etc.
